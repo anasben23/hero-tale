@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: 8b2e0261a67e567439fdd2a29664315f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7098726384254168421
+    second: Biome5_0
+  - first:
+      213: 83743428342329093
+    second: Biome5_1
+  - first:
+      213: -7522489664171141769
+    second: Biome5_2
+  - first:
+      213: 409442869873891263
+    second: Biome5_3
+  - first:
+      213: -4578698177713224950
+    second: Biome5_4
+  - first:
+      213: -1117039208746498118
+    second: Biome5_5
+  - first:
+      213: 6156748994209935047
+    second: Biome5_6
+  - first:
+      213: 5068487154597874766
+    second: Biome5_7
+  - first:
+      213: -1058646370271170739
+    second: Biome5_8
+  - first:
+      213: -6142929048472138269
+    second: Biome5_9
+  - first:
+      213: 5092608123577847690
+    second: Biome5_10
+  - first:
+      213: 6703026465389398523
+    second: Biome5_11
+  - first:
+      213: -3668014110580927921
+    second: Biome5_12
+  - first:
+      213: -9017520911846552139
+    second: Biome5_13
+  - first:
+      213: 2888143424647593487
+    second: Biome5_14
+  - first:
+      213: -1787946402529300974
+    second: Biome5_15
+  - first:
+      213: 6311494202489760811
+    second: Biome5_16
+  - first:
+      213: 6364280766404225075
+    second: Biome5_17
+  - first:
+      213: 9072382956167384423
+    second: Biome5_18
+  - first:
+      213: 3842743107728413651
+    second: Biome5_19
+  - first:
+      213: 8476290647282842896
+    second: Biome5_20
+  - first:
+      213: 3598445761497460801
+    second: Biome5_21
+  - first:
+      213: -3397503855647878815
+    second: Biome5_22
+  - first:
+      213: -5331132172974887154
+    second: Biome5_23
+  - first:
+      213: -2739467933579741061
+    second: Biome5_24
+  - first:
+      213: 7675983843446472120
+    second: Biome5_25
+  - first:
+      213: 157155639919656966
+    second: Biome5_26
+  - first:
+      213: 2993277201504140537
+    second: Biome5_27
+  - first:
+      213: 5425795886098537345
+    second: Biome5_28
+  - first:
+      213: -5286186988469351616
+    second: Biome5_29
+  - first:
+      213: 3767873646125138821
+    second: Biome5_30
+  - first:
+      213: -1021263813321596681
+    second: Biome5_31
+  - first:
+      213: -5128095567547111920
+    second: Biome5_32
+  - first:
+      213: 426241177240750171
+    second: Biome5_33
+  - first:
+      213: 346610135843350056
+    second: Biome5_34
+  - first:
+      213: 5936001094414388622
+    second: Biome5_35
+  - first:
+      213: 178996465919626158
+    second: Biome5_36
+  - first:
+      213: -7280350012855732521
+    second: Biome5_37
+  - first:
+      213: -5472284424981327089
+    second: Biome5_38
+  - first:
+      213: 2403676078120195887
+    second: Biome5_39
+  - first:
+      213: 2377241485320949057
+    second: Biome5_40
+  - first:
+      213: 8605623172922834215
+    second: Biome5_41
+  - first:
+      213: -4565920401910541362
+    second: Biome5_42
+  - first:
+      213: 6185275513992833818
+    second: Biome5_43
+  - first:
+      213: 4775165561423558709
+    second: Biome5_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Biome5_0
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 636
+        width: 485
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9256d4d6f14c7d90800000000000000
+      internalID: -7098726384254168421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_1
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 718
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f2e925434892100800000000000000
+      internalID: 83743428342329093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_2
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 718
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775188c918fba9790800000000000000
+      internalID: -7522489664171141769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_3
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 106
+        width: 378
+        height: 650
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb756aeee12aea500800000000000000
+      internalID: 409442869873891263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 106
+        width: 391
+        height: 543
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03ccaf24423570c0800000000000000
+      internalID: -4578698177713224950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_5
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 642
+        width: 52
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab74b7a02ca7f70f0800000000000000
+      internalID: -1117039208746498118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_6
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 104
+        width: 288
+        height: 492
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce6023279a217550800000000000000
+      internalID: 6156748994209935047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_7
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 104
+        width: 368
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ccf6e8632e65640800000000000000
+      internalID: 5068487154597874766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_8
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 473
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fea353cbeee41f0800000000000000
+      internalID: -1058646370271170739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_9
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 472
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edc369b39eefbaa0800000000000000
+      internalID: -6142929048472138269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_10
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 473
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f402a4b149ca640800000000000000
+      internalID: 5092608123577847690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_11
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 59
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9c39d5e0fe50d50800000000000000
+      internalID: 6703026465389398523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_12
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 65
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4214b3b998981dc0800000000000000
+      internalID: -3668014110580927921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 65
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdcabee1845bd280800000000000000
+      internalID: -9017520911846552139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_14
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 60
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0eff76842fb41820800000000000000
+      internalID: 2888143424647593487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_15
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 65
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21eadc74830ff27e0800000000000000
+      internalID: -1787946402529300974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_16
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 65
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ce655998ee69750800000000000000
+      internalID: 6311494202489760811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_17
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 65
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338ef5c33a7725850800000000000000
+      internalID: 6364280766404225075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_18
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 65
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d4aa82b3497ed70800000000000000
+      internalID: 9072382956167384423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_19
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 65
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d39b3b2f7a245530800000000000000
+      internalID: 3842743107728413651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_20
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 65
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d72443f65d1a570800000000000000
+      internalID: 8476290647282842896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_21
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 65
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140f09dca5f30f130800000000000000
+      internalID: 3598445761497460801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_22
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 63
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16196197e34a9d0d0800000000000000
+      internalID: -3397503855647878815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_23
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 65
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fec23c8830406b0800000000000000
+      internalID: -5331132172974887154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_24
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 65
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78f761cd647bf9d0800000000000000
+      internalID: -2739467933579741061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_25
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 65
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdb342f2a2968a60800000000000000
+      internalID: 7675983843446472120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_26
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 65
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6004cdbc8345e2200800000000000000
+      internalID: 157155639919656966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_27
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 65
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcfde571c14a8920800000000000000
+      internalID: 2993277201504140537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_28
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 81
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bddae7c9c4c4b40800000000000000
+      internalID: 5425795886098537345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_29
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 65
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b0efff0f0b3a6b0800000000000000
+      internalID: -5286186988469351616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_30
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 65
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58348db3e1d2a4430800000000000000
+      internalID: 3767873646125138821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_31
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 64
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0610109fdb3d1f0800000000000000
+      internalID: -1021263813321596681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_32
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 65
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016691a404855d8b0800000000000000
+      internalID: -5128095567547111920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_33
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 65
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b584416a7105ae500800000000000000
+      internalID: 426241177240750171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_34
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 65
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8262e7605186fc400800000000000000
+      internalID: 346610135843350056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_35
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 62
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d46ea8b89e06250800000000000000
+      internalID: 5936001094414388622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_36
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 39
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab803f565ceb7200800000000000000
+      internalID: 178996465919626158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_37
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 39
+        width: 90
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6393b7c3007fa90800000000000000
+      internalID: -7280350012855732521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_38
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 39
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03d5131f4a8e04b0800000000000000
+      internalID: -5472284424981327089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_39
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 0
+        width: 84
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27557768a29b5120800000000000000
+      internalID: 2403676078120195887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_40
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 39
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d80e52988adf020800000000000000
+      internalID: 2377241485320949057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_41
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 39
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d7fe46ea05d6770800000000000000
+      internalID: 8605623172922834215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_42
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 37
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3d963f59792a0c0800000000000000
+      internalID: -4565920401910541362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_43
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 38
+        width: 56
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1be6791f4386d550800000000000000
+      internalID: 6185275513992833818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome5_44
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 30
+        width: 106
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538745837cbc44240800000000000000
+      internalID: 4775165561423558709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Biome5_0: -7098726384254168421
+      Biome5_1: 83743428342329093
+      Biome5_10: 5092608123577847690
+      Biome5_11: 6703026465389398523
+      Biome5_12: -3668014110580927921
+      Biome5_13: -9017520911846552139
+      Biome5_14: 2888143424647593487
+      Biome5_15: -1787946402529300974
+      Biome5_16: 6311494202489760811
+      Biome5_17: 6364280766404225075
+      Biome5_18: 9072382956167384423
+      Biome5_19: 3842743107728413651
+      Biome5_2: -7522489664171141769
+      Biome5_20: 8476290647282842896
+      Biome5_21: 3598445761497460801
+      Biome5_22: -3397503855647878815
+      Biome5_23: -5331132172974887154
+      Biome5_24: -2739467933579741061
+      Biome5_25: 7675983843446472120
+      Biome5_26: 157155639919656966
+      Biome5_27: 2993277201504140537
+      Biome5_28: 5425795886098537345
+      Biome5_29: -5286186988469351616
+      Biome5_3: 409442869873891263
+      Biome5_30: 3767873646125138821
+      Biome5_31: -1021263813321596681
+      Biome5_32: -5128095567547111920
+      Biome5_33: 426241177240750171
+      Biome5_34: 346610135843350056
+      Biome5_35: 5936001094414388622
+      Biome5_36: 178996465919626158
+      Biome5_37: -7280350012855732521
+      Biome5_38: -5472284424981327089
+      Biome5_39: 2403676078120195887
+      Biome5_4: -4578698177713224950
+      Biome5_40: 2377241485320949057
+      Biome5_41: 8605623172922834215
+      Biome5_42: -4565920401910541362
+      Biome5_43: 6185275513992833818
+      Biome5_44: 4775165561423558709
+      Biome5_5: -1117039208746498118
+      Biome5_6: 6156748994209935047
+      Biome5_7: 5068487154597874766
+      Biome5_8: -1058646370271170739
+      Biome5_9: -6142929048472138269
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

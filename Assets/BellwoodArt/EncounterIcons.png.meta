@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: 31253b8fe5a3ea44ca4e2ab5a695a7d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3663246141613833925
+    second: EncounterIcons_0
+  - first:
+      213: -7723647340751915126
+    second: EncounterIcons_1
+  - first:
+      213: 1524508683170295462
+    second: EncounterIcons_2
+  - first:
+      213: -4694234339682182062
+    second: EncounterIcons_3
+  - first:
+      213: -5224017164857104836
+    second: EncounterIcons_4
+  - first:
+      213: -4846551361915106384
+    second: EncounterIcons_5
+  - first:
+      213: 7840398891510715037
+    second: EncounterIcons_6
+  - first:
+      213: -1442688765119017601
+    second: EncounterIcons_7
+  - first:
+      213: -3432217088544927950
+    second: EncounterIcons_8
+  - first:
+      213: 5845398977599980484
+    second: EncounterIcons_9
+  - first:
+      213: -3323487886990013316
+    second: EncounterIcons_10
+  - first:
+      213: -5123420175487402437
+    second: EncounterIcons_11
+  - first:
+      213: -7337957642758117989
+    second: EncounterIcons_12
+  - first:
+      213: 5632623939044426992
+    second: EncounterIcons_13
+  - first:
+      213: -2379600988129686331
+    second: EncounterIcons_14
+  - first:
+      213: -3056908664816653277
+    second: EncounterIcons_15
+  - first:
+      213: 6472633365805999975
+    second: EncounterIcons_16
+  - first:
+      213: -162722442393808611
+    second: EncounterIcons_17
+  - first:
+      213: -3452399093717730879
+    second: EncounterIcons_18
+  - first:
+      213: 5433680646492628044
+    second: EncounterIcons_19
+  - first:
+      213: -6814362974230344798
+    second: EncounterIcons_20
+  - first:
+      213: 8757092198667217486
+    second: EncounterIcons_21
+  - first:
+      213: -3391417661834836771
+    second: EncounterIcons_22
+  - first:
+      213: -5113018339437789928
+    second: EncounterIcons_23
+  - first:
+      213: -3665877335521019918
+    second: EncounterIcons_24
+  - first:
+      213: 4645629034490706939
+    second: EncounterIcons_25
+  - first:
+      213: -1909027704591592877
+    second: EncounterIcons_26
+  - first:
+      213: -7310852440555310665
+    second: EncounterIcons_27
+  - first:
+      213: -4538260858102526144
+    second: EncounterIcons_28
+  - first:
+      213: -2866470402248483347
+    second: EncounterIcons_29
+  - first:
+      213: -7874589360641409751
+    second: EncounterIcons_30
+  - first:
+      213: -8302879722074880399
+    second: EncounterIcons_31
+  - first:
+      213: 2916378729358184537
+    second: EncounterIcons_32
+  - first:
+      213: -3620946843548812215
+    second: EncounterIcons_33
+  - first:
+      213: -6907010036035558876
+    second: EncounterIcons_34
+  - first:
+      213: -4027594570832962637
+    second: EncounterIcons_35
+  - first:
+      213: -3430819884455128804
+    second: EncounterIcons_36
+  - first:
+      213: -3151590262754381209
+    second: EncounterIcons_37
+  - first:
+      213: -8025168138783518721
+    second: EncounterIcons_38
+  - first:
+      213: 4407620529196254898
+    second: EncounterIcons_39
+  - first:
+      213: 5044773407630569768
+    second: EncounterIcons_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EncounterIcons_0
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 947
+        width: 282
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce76b305f676d230800000000000000
+      internalID: 3663246141613833925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_1
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1209
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87771c4aa710d490800000000000000
+      internalID: -7723647340751915126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_2
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 907
+        width: 259
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae2d55f194282510800000000000000
+      internalID: 1524508683170295462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_3
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 879
+        width: 250
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c9dca3dbabadeb0800000000000000
+      internalID: -4694234339682182062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_4
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 923
+        width: 299
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36262c01109087b0800000000000000
+      internalID: -5224017164857104836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_5
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1154
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb4d57e6379dbcb0800000000000000
+      internalID: -4846551361915106384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_6
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 972
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92dcd96041becc60800000000000000
+      internalID: 7840398891510715037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_7
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 923
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d42a9363a8afbe0800000000000000
+      internalID: -1442688765119017601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_8
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 933
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f014d1eb05e50d0800000000000000
+      internalID: -3432217088544927950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_9
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 931
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3474e56670f1150800000000000000
+      internalID: 5845398977599980484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_10
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 901
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c85a8106990e1d0800000000000000
+      internalID: -3323487886990013316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_11
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 652
+        width: 266
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ef005de74f5e8b0800000000000000
+      internalID: -5123420175487402437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 837
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b952a8ee6665a2a90800000000000000
+      internalID: -7337957642758117989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_13
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 899
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4ca1031a91b2e40800000000000000
+      internalID: 5632623939044426992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_14
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 628
+        width: 287
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc8c5b4285f9fed0800000000000000
+      internalID: -2379600988129686331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_15
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 612
+        width: 355
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c2acaf3cda395d0800000000000000
+      internalID: -3056908664816653277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_16
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 827
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7672532b0c963d950800000000000000
+      internalID: 6472633365805999975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_17
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 658
+        width: 297
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1112200dc4edbdf0800000000000000
+      internalID: -162722442393808611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_18
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 794
+        width: 15
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9f21cd05d9610d0800000000000000
+      internalID: -3452399093717730879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_19
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 789
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44ab1552cf486b40800000000000000
+      internalID: 5433680646492628044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_20
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 626
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab0d6e9af48e61a0800000000000000
+      internalID: -6814362974230344798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_21
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 616
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a67e625f0778970800000000000000
+      internalID: 8757092198667217486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_22
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 349
+        width: 272
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd44955ea934fe0d0800000000000000
+      internalID: -3391417661834836771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_23
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 306
+        width: 273
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81db0c309e8ea09b0800000000000000
+      internalID: -5113018339437789928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_24
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 333
+        width: 252
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f73d1a6cff202dc0800000000000000
+      internalID: -3665877335521019918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_25
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 349
+        width: 263
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb3f074ef6987040800000000000000
+      internalID: 4645629034490706939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_26
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 570
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3525079ca65c185e0800000000000000
+      internalID: -1909027704591592877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_27
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 324
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1376b9072aa8a90800000000000000
+      internalID: -7310852440555310665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_28
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 323
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f4db65bcbd401c0800000000000000
+      internalID: -4538260858102526144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_29
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 322
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deddeca3b504838d0800000000000000
+      internalID: -2866470402248483347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_30
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 311
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92df5e6a2b6d7b290800000000000000
+      internalID: -7874589360641409751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_31
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 321
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176cee022ee36cc80800000000000000
+      internalID: -8302879722074880399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_32
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 306
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95056e1b00f097820800000000000000
+      internalID: 2916378729358184537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_33
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 23
+        width: 236
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c73b7c700dfbdc0800000000000000
+      internalID: -3620946843548812215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_34
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 46
+        width: 217
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422ea0697fe5520a0800000000000000
+      internalID: -6907010036035558876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_35
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 33
+        width: 261
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb9532b31c1b18c0800000000000000
+      internalID: -4027594570832962637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_36
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 300
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1194ba0e774360d0800000000000000
+      internalID: -3430819884455128804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 349
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762f1f69a5d4344d0800000000000000
+      internalID: -3151590262754381209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_38
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 270
+        width: 45
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff8601d810e0a090800000000000000
+      internalID: -8025168138783518721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_39
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 43
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6467bc4830b2d30800000000000000
+      internalID: 4407620529196254898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EncounterIcons_40
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 37
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82138269fa2a20640800000000000000
+      internalID: 5044773407630569768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EncounterIcons_0: 3663246141613833925
+      EncounterIcons_1: -7723647340751915126
+      EncounterIcons_10: -3323487886990013316
+      EncounterIcons_11: -5123420175487402437
+      EncounterIcons_12: -7337957642758117989
+      EncounterIcons_13: 5632623939044426992
+      EncounterIcons_14: -2379600988129686331
+      EncounterIcons_15: -3056908664816653277
+      EncounterIcons_16: 6472633365805999975
+      EncounterIcons_17: -162722442393808611
+      EncounterIcons_18: -3452399093717730879
+      EncounterIcons_19: 5433680646492628044
+      EncounterIcons_2: 1524508683170295462
+      EncounterIcons_20: -6814362974230344798
+      EncounterIcons_21: 8757092198667217486
+      EncounterIcons_22: -3391417661834836771
+      EncounterIcons_23: -5113018339437789928
+      EncounterIcons_24: -3665877335521019918
+      EncounterIcons_25: 4645629034490706939
+      EncounterIcons_26: -1909027704591592877
+      EncounterIcons_27: -7310852440555310665
+      EncounterIcons_28: -4538260858102526144
+      EncounterIcons_29: -2866470402248483347
+      EncounterIcons_3: -4694234339682182062
+      EncounterIcons_30: -7874589360641409751
+      EncounterIcons_31: -8302879722074880399
+      EncounterIcons_32: 2916378729358184537
+      EncounterIcons_33: -3620946843548812215
+      EncounterIcons_34: -6907010036035558876
+      EncounterIcons_35: -4027594570832962637
+      EncounterIcons_36: -3430819884455128804
+      EncounterIcons_37: -3151590262754381209
+      EncounterIcons_38: -8025168138783518721
+      EncounterIcons_39: 4407620529196254898
+      EncounterIcons_4: -5224017164857104836
+      EncounterIcons_40: 5044773407630569768
+      EncounterIcons_5: -4846551361915106384
+      EncounterIcons_6: 7840398891510715037
+      EncounterIcons_7: -1442688765119017601
+      EncounterIcons_8: -3432217088544927950
+      EncounterIcons_9: 5845398977599980484
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
